@@ -939,4 +939,5 @@ class VibSimulation:
 if __name__ == '__main__':
     # This will plot the default state - to use the interactive one, import
     # this in a Jupyter notebook.
+    print("This is an interactive tutorial of a vibrations system")
     fig = VibSimulation()
